@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  font-family: "Inter", sans-serif;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f6f1ea;
+  font-family: "Inter", sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.range-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 1rem;
+  width: 1rem;
+  border-radius: 9999px;
+  border: 2px solid white;
+  background: #0f766e;
+  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.35);
+}
+
+.range-thumb::-moz-range-thumb {
+  height: 1rem;
+  width: 1rem;
+  border: 2px solid white;
+  border-radius: 9999px;
+  background: #0f766e;
+  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.35);
+}
